@@ -1,0 +1,4 @@
+[stdout]
+DEMO-FOLLOWUP FAIL input=P04 expected=P04/12 actual=P03/24 checks=1
+
+[stderr]

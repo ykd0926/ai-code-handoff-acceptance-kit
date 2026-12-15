@@ -1,0 +1,4 @@
+[stdout]
+DEMO-FOLLOWUP PASS input=P04 expected=P04/12 actual=P04/12 checks=1
+
+[stderr]

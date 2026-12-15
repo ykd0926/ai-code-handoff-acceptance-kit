@@ -1,0 +1,4 @@
+[stdout]
+DEMO-FOLLOWUP BLOCKED step=load_fixture missing=fixture-v1.json error=FileNotFoundError checks=0
+
+[stderr]

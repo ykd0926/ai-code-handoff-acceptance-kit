@@ -1,0 +1,18 @@
+{
+  "case_id": "DEMO-FOLLOWUP",
+  "scope": "synthetic_example",
+  "author": "杨凯迪（Cody）",
+  "organization": "深圳市千帆共创科技有限公司",
+  "run_started_utc": "2026-12-11T14:57:00+00:00",
+  "python_version": "3.11.9",
+  "operating_system": "Windows",
+  "case_script_sha256": "4880b3ed4fa204286782856a6a0457d57a1e2989b2e1c1a7321d89ee89a5163b",
+  "mode": "pass",
+  "reproduce_command": "python verify_followup.py pass",
+  "expected_exit_code": 0,
+  "actual_exit_code": 0,
+  "expected_output": "DEMO-FOLLOWUP PASS input=P04 expected=P04/12 actual=P04/12 checks=1",
+  "actual_output": "DEMO-FOLLOWUP PASS input=P04 expected=P04/12 actual=P04/12 checks=1",
+  "log_file": "pass.log",
+  "reproduced": true
+}
